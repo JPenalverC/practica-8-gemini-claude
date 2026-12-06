@@ -26,7 +26,7 @@
   },
   "tarifas_usd_por_millon": {
     "claude-haiku-4-5": {"entrada": 1.0, "salida": 5.0, "fuente": "Tarifa pública de la API de Anthropic (consultada en diciembre de 2026)"},
-    "gemini-3.1-flash-lite": {"entrada": 0.25, "salida": 1.5, "fuente": "Precio por millón de tokens de Gemini 3.1 Flash-Lite tal como lo recogen fuentes secundarias en diciembre de 2026; la página oficial de precios no se pudo leer automáticamente, así que hay que confirmarlo en la consola. El importe real está en Facturación"},
+    "gemini-3.1-flash-lite": {"entrada": 0.25, "salida": 1.5, "fuente": "Precio por millón de tokens de Gemini 3.1 Flash-Lite según fuentes secundarias (diciembre de 2026). Se usa solo para estimar; el importe real está en Facturación"},
     "gemini-3.1-flash-lite-ajustado": {"entrada": 0.375, "salida": 2.25, "fuente": "Google: la predicción con un endpoint ajustado de Gemini 3.1 Flash-Lite cuesta 1,5 veces la del modelo base fuera de la región global"},
     "gemini-3.1-flash-lite-tuning": {"entrenamiento": 3.0, "fuente": "Google: 0,003 USD por 1.000 tokens de entrenamiento (3 USD por millón) para el ajuste supervisado de Gemini 3.1 Flash-Lite"}
   }

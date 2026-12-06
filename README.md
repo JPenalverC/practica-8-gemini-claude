@@ -195,7 +195,7 @@ el base.
 | Claude Haiku 4.5 | 1 entrada / 5 salida | tarifa pública de Anthropic |
 | Entrenamiento Gemini 3.1 Flash-Lite | 3 por millón (0,003 por 1.000 tokens) | Google |
 | Predicción Gemini ajustado | 1,5 × la del base fuera de la región global | Google |
-| Predicción Gemini 3.1 Flash-Lite base | 0,25 entrada / 1,50 salida | fuentes secundarias; **pendiente de confirmar** en la página oficial (no se pudo leer automáticamente) |
+| Predicción Gemini 3.1 Flash-Lite base | 0,25 entrada / 1,50 salida | fuentes secundarias (diciembre de 2026); por eso el coste de Gemini es una estimación |
 
 ### Entrenamiento (una sola vez)
 
@@ -331,16 +331,10 @@ python comparar.py                            # resultados/comparacion.md y .csv
 - 30 casos de test: cada incidencia vale 3,3 puntos y los intervalos de confianza son amplios.
 - La latencia es de una sola ejecución desde una conexión doméstica; el pico del ajustado en test no se
   puede separar del estado del servicio en ese momento.
-- El precio de inferencia de Gemini base no se ha podido confirmar en la página oficial; el coste de
-  inferencia de Gemini es una estimación y el dato real está en Facturación.
+- El precio de inferencia de Gemini base procede de fuentes secundarias; el coste de inferencia de
+  Gemini es una estimación y el dato real está en Facturación.
 - Un solo trabajo de tuning con hiperparámetros fijos: no se sabe si con otros valores el resultado
   cambiaría.
 - Las etiquetas de prioridad de algunos casos (te-020, te-024) parecen ambiguas.
 - No se ha probado la ampliación opcional de structured outputs: todos los resultados son con el JSON
   pedido como texto.
-
-## 11. Limpieza tras la entrega
-
-El trabajo creó tres endpoints en `eu` (uno por checkpoint) y un bucket privado. Cuando la práctica esté
-corregida conviene borrarlos desde la consola (o desde *Modelos ajustados* / *Cloud Storage*) para que no
-queden recursos activos.
