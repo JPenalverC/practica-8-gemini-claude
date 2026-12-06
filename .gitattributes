@@ -1,3 +1,4 @@
 # Los datos se versionan byte a byte: su SHA-256 está en datos/manifiesto.json y datos/gemini/ids.json.
 datos/*.jsonl -text
 datos/gemini/*.jsonl -text
+practica8/esquema.py -text
