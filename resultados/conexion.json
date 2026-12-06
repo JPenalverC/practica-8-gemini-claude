@@ -1,0 +1,30 @@
+[
+  {
+    "condicion": "gemini_base",
+    "ok": true,
+    "salida": "API lista.",
+    "duracion_s": 1.895,
+    "tokens_entrada": 13,
+    "tokens_salida": 3,
+    "tokens_pensamiento": 0,
+    "motivo_parada": "STOP",
+    "modelo_respuesta": "gemini-3.1-flash-lite",
+    "id_respuesta": "RVkVa-ShM5GPssgP2trQ2Q0",
+    "recurso": "gemini-3.1-flash-lite",
+    "ubicacion": "eu"
+  },
+  {
+    "condicion": "gemini_ajustado",
+    "ok": true,
+    "salida": "API lista.",
+    "duracion_s": 1.939,
+    "tokens_entrada": 13,
+    "tokens_salida": 3,
+    "tokens_pensamiento": 0,
+    "motivo_parada": "STOP",
+    "modelo_respuesta": "gemini-3.1-flash-lite@default",
+    "id_respuesta": "R1kVa-n6JaaNssgPh-aS8Qs",
+    "recurso": "projects/713385259009/locations/eu/endpoints/3298464514583822336",
+    "ubicacion": "eu"
+  }
+]

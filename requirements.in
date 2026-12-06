@@ -1,0 +1,7 @@
+# Cliente de Google Gen AI (Vertex AI / Gemini Enterprise Agent Platform): tuning e inferencia
+google-genai==3.7.0
+# Subida de los JSONL al bucket de Cloud Storage
+google-cloud-storage==3.17.3
+# SDK de Anthropic 1.x: usa la versión de API 2023-06-01, que admite temperature=0
+anthropic==1.17.0
+python-dotenv==1.2.4

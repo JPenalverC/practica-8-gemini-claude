@@ -1,0 +1,33 @@
+{
+  "_descripcion": "Configuración FIJA de la práctica 8. Se decide antes de mirar el test y es la misma para Gemini base y Gemini ajustado. Los identificadores de proyecto, ubicaciones y modelos van en variables de entorno (.env), no aquí.",
+  "protocolo": {
+    "temperatura": 0,
+    "max_tokens_salida": 160,
+    "json_mode": false,
+    "herramientas_de_formato": false,
+    "reparacion": false,
+    "reintentos": 0,
+    "_nota": "Mismo límite de salida (160) que Qwen en la práctica 7. El JSON se pide como texto en el prompt; cualquier fallo cuenta como error."
+  },
+  "gemini": {
+    "thinking_level": "MINIMAL",
+    "tuning": {
+      "metodo": "SFT (ajuste supervisado gestionado por Google)",
+      "epocas": 3,
+      "adapter_size": 8,
+      "nombre_modelo_ajustado": "acme-soporte-p8",
+      "prefijo_bucket": "practica8-acme",
+      "_nota": "3 épocas, igual que el LoRA de Qwen. Tamaño de adaptador 8 (escala de Google: 1, 2, 4, 8, 16, 32). Sin búsqueda de hiperparámetros."
+    }
+  },
+  "claude": {
+    "fewshot_version": "v2",
+    "_nota": "Claude no se ajusta: recibe las instrucciones básicas y los 12 ejemplos del train congelados en la práctica 7 (prompts/fewshot.json, versión v2)."
+  },
+  "tarifas_usd_por_millon": {
+    "claude-haiku-4-5": {"entrada": 1.0, "salida": 5.0, "fuente": "Tarifa pública de la API de Anthropic (consultada en diciembre de 2026)"},
+    "gemini-3.1-flash-lite": {"entrada": 0.25, "salida": 1.5, "fuente": "Precio por millón de tokens de Gemini 3.1 Flash-Lite tal como lo recogen fuentes secundarias en diciembre de 2026; la página oficial de precios no se pudo leer automáticamente, así que hay que confirmarlo en la consola. El importe real está en Facturación"},
+    "gemini-3.1-flash-lite-ajustado": {"entrada": 0.375, "salida": 2.25, "fuente": "Google: la predicción con un endpoint ajustado de Gemini 3.1 Flash-Lite cuesta 1,5 veces la del modelo base fuera de la región global"},
+    "gemini-3.1-flash-lite-tuning": {"entrenamiento": 3.0, "fuente": "Google: 0,003 USD por 1.000 tokens de entrenamiento (3 USD por millón) para el ajuste supervisado de Gemini 3.1 Flash-Lite"}
+  }
+}

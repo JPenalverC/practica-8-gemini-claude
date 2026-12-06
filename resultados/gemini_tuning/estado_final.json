@@ -1,0 +1,213 @@
+{
+  "fecha_consulta": "2026-12-06T12:46:52+00:00",
+  "sdk_http_response": {
+    "headers": {
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Sun, 06 Dec 2026 12:46:52 GMT",
+      "server": "ESF",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    }
+  },
+  "name": "projects/713385259009/locations/europe-west4/tuningJobs/2612829473187299328",
+  "state": "JOB_STATE_SUCCEEDED",
+  "create_time": "2026-12-06T12:11:41.463500Z",
+  "start_time": "2026-12-06T12:13:02.596978Z",
+  "end_time": "2026-12-06T12:46:19.977144Z",
+  "update_time": "2026-12-06T12:46:19.977144Z",
+  "base_model": "gemini-3.1-flash-lite",
+  "tuned_model": {
+    "model": "projects/713385259009/locations/eu/models/710724316194406400@1",
+    "endpoint": "projects/713385259009/locations/eu/endpoints/3298464514583822336",
+    "checkpoints": [
+      {
+        "checkpoint_id": "1",
+        "epoch": 2,
+        "step": 12,
+        "endpoint": "projects/713385259009/locations/eu/endpoints/3983011657944137728"
+      },
+      {
+        "checkpoint_id": "2",
+        "epoch": 3,
+        "step": 24,
+        "endpoint": "projects/713385259009/locations/eu/endpoints/8594697676371525632"
+      },
+      {
+        "checkpoint_id": "3",
+        "epoch": 3,
+        "step": 35,
+        "endpoint": "projects/713385259009/locations/eu/endpoints/3298464514583822336"
+      }
+    ]
+  },
+  "supervised_tuning_spec": {
+    "hyper_parameters": {
+      "adapter_size": "ADAPTER_SIZE_EIGHT",
+      "epoch_count": 3,
+      "learning_rate_multiplier": 2.0
+    },
+    "training_dataset_uri": "gs://practica8-acme-73651c8a/practica8-acme/train.jsonl",
+    "validation_dataset_uri": "gs://practica8-acme-73651c8a/practica8-acme/validacion.jsonl"
+  },
+  "tuning_data_stats": {
+    "supervised_tuning_data_stats": {
+      "total_billable_token_count": 80565,
+      "tuning_dataset_example_count": 240,
+      "user_dataset_examples": [
+        {
+          "parts": [
+            {
+              "text": "Hola, equipo de soporte. Los correos salen con una firma antigua. Es solo una consulta. Quedo atento."
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "parts": [
+            {
+              "text": "{\"categoria\": \"correo\", \"prioridad\": \"baja\", \"respuesta\": \"Actualiza la firma en Configuración > Firma de correo. Lo atenderemos en cuanto sea posible.\"}"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "parts": [
+            {
+              "text": "Hola. Escribo desde la oficina de Madrid. El teclado escribe letras repetidas. Cuando podáis, sin prisa. Quedo atento."
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "parts": [
+            {
+              "text": "{\"categoria\": \"hardware\", \"prioridad\": \"baja\", \"respuesta\": \"Prueba otro puerto USB; si continúa, te cambiaremos el teclado. Lo atenderemos en cuanto sea posible.\"}"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "parts": [
+            {
+              "text": "Hola, equipo de soporte. Soy de recursos humanos. La intranet dice que no tengo permisos desde ayer. No es grave, pero se repite varias veces al día. ¿Podéis revisarlo?"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "parts": [
+            {
+              "text": "{\"categoria\": \"acceso\", \"prioridad\": \"media\", \"respuesta\": \"Estamos revisando los permisos asignados a tu usuario. Lo revisaremos con prioridad media.\"}"
+            }
+          ],
+          "role": "model"
+        }
+      ],
+      "user_input_token_distribution": {
+        "buckets": [
+          {
+            "count": 13.0,
+            "left": 281.0,
+            "right": 285.0
+          },
+          {
+            "count": 44.0,
+            "left": 286.0,
+            "right": 289.0
+          },
+          {
+            "count": 56.0,
+            "left": 290.0,
+            "right": 293.0
+          },
+          {
+            "count": 88.0,
+            "left": 294.0,
+            "right": 298.0
+          },
+          {
+            "count": 26.0,
+            "left": 299.0,
+            "right": 302.0
+          },
+          {
+            "count": 13.0,
+            "left": 303.0,
+            "right": 306.0
+          }
+        ],
+        "max": 306.0,
+        "mean": 293.6875,
+        "median": 294.0,
+        "min": 281.0,
+        "p5": 285.0,
+        "p95": 303.0,
+        "sum": 70485
+      },
+      "user_message_per_example_distribution": {
+        "buckets": [
+          {
+            "count": 240.0,
+            "left": 2.0,
+            "right": 2.0
+          }
+        ],
+        "max": 2.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2.0,
+        "p5": 2.0,
+        "p95": 2.0,
+        "sum": 480
+      },
+      "user_output_token_distribution": {
+        "buckets": [
+          {
+            "count": 4.0,
+            "left": 33.0,
+            "right": 35.0
+          },
+          {
+            "count": 44.0,
+            "left": 36.0,
+            "right": 38.0
+          },
+          {
+            "count": 69.0,
+            "left": 39.0,
+            "right": 41.0
+          },
+          {
+            "count": 66.0,
+            "left": 42.0,
+            "right": 44.0
+          },
+          {
+            "count": 31.0,
+            "left": 45.0,
+            "right": 47.0
+          },
+          {
+            "count": 26.0,
+            "left": 48.0,
+            "right": 50.0
+          }
+        ],
+        "max": 50.0,
+        "mean": 42.0,
+        "median": 42.0,
+        "min": 33.0,
+        "p5": 37.0,
+        "p95": 49.0,
+        "sum": 10080
+      }
+    }
+  },
+  "experiment": "projects/713385259009/locations/europe-west4/metadataStores/default/contexts/tuning-experiment-20261206041539910883",
+  "tuned_model_display_name": "acme-soporte-p8"
+}

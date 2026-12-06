@@ -1,0 +1,44 @@
+{
+  "fecha_creacion": "2026-12-06T12:11:41+00:00",
+  "especificacion": {
+    "proyecto": "project-73651c8a-de77-46a4-947",
+    "region_tuning": "europe-west4",
+    "region_inferencia": "eu",
+    "modelo_base": "gemini-3.1-flash-lite",
+    "train_uri": "gs://practica8-acme-73651c8a/practica8-acme/train.jsonl",
+    "validacion_uri": "gs://practica8-acme-73651c8a/practica8-acme/validacion.jsonl",
+    "epocas": 3,
+    "adapter_size": 8,
+    "nombre_modelo_ajustado": "acme-soporte-p8"
+  },
+  "respuesta_google": {
+    "sdk_http_response": {
+      "headers": {
+        "content-type": "application/json; charset=UTF-8",
+        "vary": "Origin, X-Origin, Referer",
+        "content-encoding": "gzip",
+        "date": "Sun, 06 Dec 2026 12:11:41 GMT",
+        "server": "ESF",
+        "x-xss-protection": "0",
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "name": "projects/713385259009/locations/europe-west4/tuningJobs/2612829473187299328",
+    "state": "JOB_STATE_PENDING",
+    "create_time": "2026-12-06T12:11:41.463500Z",
+    "update_time": "2026-12-06T12:11:41.463500Z",
+    "base_model": "gemini-3.1-flash-lite",
+    "supervised_tuning_spec": {
+      "hyper_parameters": {
+        "adapter_size": "ADAPTER_SIZE_EIGHT",
+        "epoch_count": 3
+      },
+      "training_dataset_uri": "gs://practica8-acme-73651c8a/practica8-acme/train.jsonl",
+      "validation_dataset_uri": "gs://practica8-acme-73651c8a/practica8-acme/validacion.jsonl"
+    },
+    "tuned_model_display_name": "acme-soporte-p8"
+  }
+}

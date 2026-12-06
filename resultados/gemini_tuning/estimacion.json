@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-06T12:10:54+00:00",
+  "ejemplos_train": 240,
+  "tokens_instrucciones_por_ejemplo": 269,
+  "tokens_incidencias_y_respuestas": 17928,
+  "tokens_por_epoca_aprox": 82488,
+  "epocas": 3,
+  "tokens_entrenamiento_aprox": 247464,
+  "precio_usd_por_millon_tokens_entrenamiento": 3.0,
+  "coste_estimado_usd": 0.7424,
+  "nota": "Estimación orientativa con count_tokens; el importe real se consulta en la facturación de Google Cloud."
+}

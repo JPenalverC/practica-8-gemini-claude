@@ -1,0 +1,7 @@
+condicion,json_valido,categoria,prioridad,ambas,casos,latencia_mediana_s,tokens_entrada_medios,tokens_salida_medios,coste_inferencia_usd,hardware_proveedor
+Qwen3-0.6B base,30,12,6,2,30,1.18,346,51.8,,"Local, RTX 5060 Laptop (8 GB)"
+Qwen3-0.6B + few-shot (12 ej.),30,23,13,10,30,1.13,1457,47.3,,"Local, RTX 5060 Laptop (8 GB)"
+Qwen3-0.6B + LoRA,30,24,27,22,30,2.17,346,48.5,,"Local, RTX 5060 Laptop (8 GB)"
+Gemini 3.1 Flash-Lite base,30,30,26,26,30,1.82,298,51.2,0.0045,Google Cloud (eu)
+Gemini 3.1 Flash-Lite ajustado,30,30,28,28,30,12.54,298,45.2,0.0064,Google Cloud (eu)
+Claude Haiku 4.5 + few-shot (12 ej.),30,30,26,26,30,0.98,1619,60.2,0.0576,API de Anthropic
